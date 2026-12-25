@@ -3,51 +3,83 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Vishal Sharma — Cloud &amp; Technology Leadership</title>
-<meta name="description" content="Vishal Sharma on cloud technology, building global engineering teams, and a career spanning Cisco and Amazon Web Services.">
+<title>Vishal Sharma — Cloud &amp; Global Engineering Leadership</title>
+<meta name="description" content="Explore Vishal Sharma’s work at Amazon Web Services and Cisco, from building a consulting team in Bangalore to leading network engineers across five countries.">
+<meta name="theme-color" content="#060c16">
 <link rel="icon" href="mark.svg">
 <link rel="stylesheet" href="style.css">
+<script defer src="assets/three.min.js"></script>
+<script defer src="assets/map.js"></script>
 <script defer src="motion.js"></script>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol></svg>
 <main>
-<section id="home">
-<canvas aria-hidden="true"></canvas>
-<header class="wrap">
-<a href="#home" aria-label="Vishal Sharma home"><img src="mark.svg" width="56" height="36" alt=""></a>
-<nav><a href="#home">Home</a><a href="#about">About</a><a href="#experience">Experience</a></nav>
-<a class="pill" href="#contact">Let’s connect <svg class="up"><use href="#arrow"/></svg></a>
-</header>
-<div class="hero wrap">
-<div class="art"><img src="flux.webp" alt="" fetchpriority="high"></div>
-<div class="intro">
-<div class="label"><i></i> Cloud &amp; Technology Leader</div>
-<h1>Vishal<br><span>Sharma</span></h1>
-<p>I lead global engineering teams and help enterprises modernize their networks and move to the cloud.</p>
-<div class="actions"><a class="primary" href="#experience">Explore experience <svg class="down"><use href="#arrow"/></svg></a>
-<a class="social" href="https://www.linkedin.com/in/vishal1012/"><b>in</b> LinkedIn <svg class="up"><use href="#arrow"/></svg></a></div>
+<section id="top">
+<div id="stage" aria-hidden="true"></div>
+<header><a class="name" href="#top">Vishal Sharma</a>
+<nav id="menu"><a href="#global">Global teams</a><a href="#career">Career</a><a href="#community">Community</a><a href="#contact">Contact</a></nav>
+<a href="https://www.linkedin.com/in/vishal1012/">LinkedIn ↗</a>
+<button id="toggle" aria-expanded="false" aria-controls="menu">Menu</button></header>
+<div class="lead">
+<h1>Vishal Sharma</h1>
+<p>I work in cloud technology at Amazon Web Services. At Cisco, I led a team of network consulting engineers across five countries.</p>
+<a class="action" href="#global">Explore my work <span>↓</span></a>
+</div>
+<div class="meta"><span>Atlanta, Georgia &nbsp; <time id="local"></time></span><button id="motion">Pause motion</button></div>
+</section>
+
+<section id="global" class="wrap split">
+<div>
+<h2>One team across five countries.</h2>
+<p>At Cisco, I led more than 380 network consulting engineers across Asia, Europe and North America. We helped customers plan migrations and keep their networks running.</p>
+<p class="hint">Select a country or swipe the globe to compare local times with Atlanta.</p>
+<div class="countries" role="group" aria-label="Explore team locations">
+<button aria-pressed="true">India</button><button>China</button><button>Poland</button><button>Mexico</button><button>United States</button>
 </div>
 </div>
-<div class="base wrap"><a href="#about"><svg class="down"><use href="#arrow"/></svg>Scroll to explore</a><button type="button" aria-label="Pause motion"><span></span></button></div>
+<figure>
+<div id="globe" aria-hidden="true"></div>
+<figcaption><button id="prev" aria-label="Previous country">←</button><div><strong id="place" aria-live="polite"></strong><time id="there"></time></div><button id="next" aria-label="Next country">→</button></figcaption>
+</figure>
 </section>
-<section class="wrap detail" id="about">
-<div class="label">01 &nbsp; / &nbsp; About</div>
-<div><h2>From networks to cloud.</h2>
-<p>At Cisco, I helped build a network consulting team from its first hire to more than 250 engineers. As we expanded across countries, we had to figure out how to share what we learned on one customer’s network with teams working halfway around the world.</p>
-<p>That question still interests me in my work at Amazon Web Services. How do you make a hard problem easier for the next team to solve?</p></div>
-</section>
-<section class="wrap detail" id="experience">
-<div class="label">02 &nbsp; / &nbsp; Experience</div>
-<div><h2>Career highlights</h2>
-<details open><summary>Amazon Web Services</summary><p>I work on cloud technology at AWS in Atlanta. My training at AWS spans solutions architecture and the foundations of generative AI.</p></details>
-<details><summary>Cisco Systems</summary><p>As a director in Advanced Services, I led network consulting teams across Asia, Europe and North America. Together we helped service providers and enterprise customers plan migrations, deploy new infrastructure and keep networks running.</p></details></div>
-</section>
-<section class="wrap detail" id="contact">
-<div class="label">03 &nbsp; / &nbsp; Contact</div>
-<div><h2>Let’s connect.</h2><p>Building a cloud team or planning a network migration? I’d love to hear what you’re working on.</p><a class="primary" href="https://www.linkedin.com/in/vishal1012/">Connect on LinkedIn <svg class="up"><use href="#arrow"/></svg></a></div>
+
+<section class="band"><div class="wrap split">
+<div><div class="steps" role="group" aria-label="Stages of team growth"><button aria-pressed="true">First hire</button><button>250+</button><button>380+</button></div>
+<div id="story" aria-live="polite">
+<article><h2>The first hire</h2><p>I helped make the case for a network consulting team in Bangalore and brought in our first engineer. We developed a training process to prepare new consultants for work on customer networks.</p></article>
+<article hidden><h2>Growing in Bangalore</h2><p>As we grew to more than 250 engineers, we changed how we trained people, assigned work and reviewed quality. We wanted the lessons from one customer’s network to reach the team working on the next one.</p></article>
+<article hidden><h2>Sharing the model</h2><p>Other delivery centers adopted our approach. With more than 380 engineers across five countries, we could offer customers help with wireless networks, security, migrations and testing.</p></article>
+</div></div>
+<figure><svg viewBox="0 0 500 320" id="network" aria-hidden="true"></svg><figcaption id="scale">One engineer in Bangalore</figcaption></figure>
+</div></section>
+
+<section class="wrap chapter" id="career"><h2>Career</h2>
+<div class="timeline">
+<details open><summary>Amazon Web Services<small>Cloud technology · Atlanta</small></summary>
+<p>My work in Atlanta brought me from network infrastructure into cloud technology. At AWS, I’ve studied how to design cloud architectures and how generative AI models work.</p>
+<a href="#education">Education and credentials ↓</a></details>
+<details><summary>Cisco Systems<small>Director, Advanced Services · From 2010</small></summary>
+<p>I led teams delivering services for enterprise customers and service providers. Alongside the engineering work, I managed service strategy and the financial performance of subscription and project work.</p>
+<p>Our projects spanned voice, video and wireless networks, from planning migrations through supporting customers after launch.</p></details>
+<details><summary>Cisco Systems<small>Manager, Advanced Services · 2006–2010</small></summary>
+<p>In Bangalore, I managed network consulting engineers and helped develop the hiring, training and quality review practices that we later took to other delivery centers.</p></details>
+</div></section>
+<section class="band"><div class="wrap chapter"><h2>Leadership</h2>
+<div><h3>Finding common ground</h3><p>Aditya Kaul, who worked with me at Cisco from 2005 to 2012, remembers meetings where people started with opposing views. He describes how I helped the group agree on a direction while keeping the conversation open.</p>
+<a href="https://www.linkedin.com/in/vishal1012/">Read recommendations on LinkedIn ↗</a></div></div></section>
+<section class="wrap chapter" id="education"><h2>Education</h2><div>
+<h3>University of Pune</h3>
+<p>My technical education continued at AWS, where I earned these credentials.</p>
+<ul><li>AWS Certified Solutions Architect – Associate <time>2020</time></li><li>AWS Generative AI Foundational (L100) <time>2025</time></li></ul></div></section>
+<section class="band" id="community"><div class="wrap chapter"><h2>Community</h2>
+<div>
+<details open><summary>Atlanta Community Food Bank</summary><p>I helped sort, box and prepare food for shipment at the main distribution center.</p><a href="https://www.acfb.org/">Visit the food bank ↗</a></details>
+<details><summary>The Akshaya Patra Foundation</summary><p>I began volunteering in 2014 with the foundation, which provides school meals for children in India.</p><a href="https://www.akshayapatra.org/">Explore the school meals program ↗</a></details></div>
+</div></section>
+<section id="contact">
+<h2>Let’s talk.</h2><p>I’m happy to compare notes on growing engineering teams, moving to the cloud or working across borders.</p>
+<a class="action" href="https://www.linkedin.com/in/vishal1012/">Connect on LinkedIn <span>↗</span></a>
 </section>
 </main>
-<footer class="wrap">© Vishal Sharma <a href="#home">Back to top ↑</a></footer>
-</body>
-</html>
+<footer><a href="#top">Back to top ↑</a><a href="https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/">Earth imagery by NASA Earth Observatory / Joshua Stevens</a></footer>
+</body></html>
